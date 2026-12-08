@@ -1,0 +1,60 @@
+{
+    "project": "URBAN5111_NYC_R_Line",
+    "study_area": "New York City",
+    "subway_line": "R",
+    "mappluto_version": "26v2",
+    "borough_boundary_version": "26c",
+    "initial_stations": 45,
+    "common_sample_stations": 41,
+    "fixed_robustness_sample_stations": 38,
+    "coordinate_system": "NAD83 / New York Long Island",
+    "epsg": 32118,
+    "distance_unit": "metre",
+    "area_unit": "square metre",
+    "buffer_radii_m": [
+        300,
+        500,
+        1000
+    ],
+    "annular_zones_m": [
+        [
+            0,
+            300
+        ],
+        [
+            300,
+            500
+        ],
+        [
+            500,
+            1000
+        ]
+    ],
+    "main_classification": "main_7",
+    "functional_classes": [
+        "RES",
+        "MIX",
+        "COM",
+        "IND",
+        "TRA",
+        "PUB",
+        "GRN"
+    ],
+    "excluded_from_main_entropy": [
+        "VAC",
+        "UNK"
+    ],
+    "main_index": "Normalised Shannon entropy",
+    "alternative_index": "Normalised Simpson diversity",
+    "baseline_quality_threshold": 0.95,
+    "alternative_quality_thresholds": [
+        0.9,
+        0.98
+    ],
+    "scale_response_threshold": 0.02,
+    "own_sample_scenarios": 30,
+    "unique_fixed_sample_methods": 10,
+    "map_resolution_dpi": 300,
+    "shapefile_missing_robustness": -9999,
+    "shapefile_robustness_valid_field": "robust_ok"
+}

@@ -1,0 +1,6 @@
+﻿output,input_count,invalid_xy,output_count,target_epsg
+data\processed\02_MTA_Stations\MTA_Subway_Stations_CSV.shp,496,0,496,32118
+data\processed\03_MTA_Complexes\MTA_Subway_Complexes_CSV.shp,445,0,445,32118
+data\processed\08_Subway_Entrances\MTA_Subway_Entrances_CSV.shp,2120,0,2120,32118
+data\processed\02_MTA_Stations\R_stations_candidate.shp,45,0,45,32118
+data\processed\08_Subway_Entrances\R_entrances.shp,343,0,343,32118

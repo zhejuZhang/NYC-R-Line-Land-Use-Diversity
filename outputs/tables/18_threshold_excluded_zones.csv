@@ -1,0 +1,15 @@
+﻿site_id,stop_name,borough,outer_m,class_availability,eligible_base,threshold,reason
+R_20,City Hall,Manhattan,1000,0.9332397116686596,True,0.95,Class availability below threshold
+R_624,Cortlandt St,Manhattan,1000,0.9078885919886318,True,0.95,Class availability below threshold
+R_22,Rector St,Manhattan,1000,0.9229162476970608,True,0.95,Class availability below threshold
+R_26,DeKalb Av,Brooklyn,300,0.9445215742322386,True,0.95,Class availability below threshold
+R_611,Times Sq-42 St,Manhattan,300,0.9660657903419304,True,0.98,Class availability below threshold
+R_20,City Hall,Manhattan,1000,0.9332397116686596,True,0.98,Class availability below threshold
+R_624,Cortlandt St,Manhattan,500,0.9769216400718472,True,0.98,Class availability below threshold
+R_624,Cortlandt St,Manhattan,1000,0.9078885919886318,True,0.98,Class availability below threshold
+R_22,Rector St,Manhattan,500,0.9572060759366592,True,0.98,Class availability below threshold
+R_22,Rector St,Manhattan,1000,0.9229162476970608,True,0.98,Class availability below threshold
+R_635,Whitehall St-South Ferry,Manhattan,1000,0.9594771979767024,True,0.98,Class availability below threshold
+R_26,DeKalb Av,Brooklyn,300,0.9445215742322386,True,0.98,Class availability below threshold
+R_26,DeKalb Av,Brooklyn,500,0.97959964022361,True,0.98,Class availability below threshold
+R_617,Atlantic Av-Barclays Ctr,Brooklyn,300,0.9773044337269984,True,0.98,Class availability below threshold

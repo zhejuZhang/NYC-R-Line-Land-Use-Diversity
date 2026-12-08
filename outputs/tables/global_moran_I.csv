@@ -1,0 +1,9 @@
+﻿weight_type,metric,n,isolates,moran_I,randomisation_expected_I
+symmetric_knn4_row_standardised,H300,41,0,0.2728403039457558,-0.025
+symmetric_knn4_row_standardised,H500,41,0,0.34920820850677836,-0.025
+symmetric_knn4_row_standardised,H1000,41,0,0.5564457519929386,-0.025
+symmetric_knn4_row_standardised,delta_H,41,0,0.29463091944908915,-0.025
+original_route_adjacency,H300,41,0,0.3728333911777993,-0.025
+original_route_adjacency,H500,41,0,0.4904274238725076,-0.025
+original_route_adjacency,H1000,41,0,0.8063462646232075,-0.025
+original_route_adjacency,delta_H,41,0,0.4099902850900933,-0.025

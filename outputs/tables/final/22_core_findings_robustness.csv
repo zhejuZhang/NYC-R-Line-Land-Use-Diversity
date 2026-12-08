@@ -1,0 +1,11 @@
+﻿sample,finding,supported_scenarios,total_scenarios,support_fraction
+own_30,Mean diversity increases at both steps,30,30,1.0
+own_30,Majority of stations increase,30,30,1.0
+own_30,Endpoint rank rho below 300–500 rho,30,30,1.0
+own_30,Endpoint rank rho below 500–1000 rho,30,30,1.0
+own_30,Endpoint top10 Jaccard below 0.5,30,30,1.0
+fixed_10,Mean diversity increases at both steps,10,10,1.0
+fixed_10,Majority of stations increase,10,10,1.0
+fixed_10,Endpoint rank rho below 300–500 rho,10,10,1.0
+fixed_10,Endpoint rank rho below 500–1000 rho,10,10,1.0
+fixed_10,Endpoint top10 Jaccard below 0.5,10,10,1.0

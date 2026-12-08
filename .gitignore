@@ -1,0 +1,27 @@
+# Large and locally regenerated source/working data
+/data/raw/**
+!/data/raw/**/
+!/data/raw/**/.gitkeep
+!/data/raw/**/README.md
+/data/processed/**
+!/data/processed/.gitkeep
+*.gdb/
+*.lock
+*.sr.lock
+*.tmp
+**/.backups/
+**/GpMessages/
+**/ImportLog/
+**/Index/
+**/.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Large generated map; keep the PNG in Git
+/outputs/maps/final/M11_Corridor_Parcel_Landuse_Multiscale.svg
+
+# Local manuscript (share only with permission)
+/report/*.docx
+/report/*.pdf

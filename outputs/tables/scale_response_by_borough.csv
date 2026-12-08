@@ -1,0 +1,18 @@
+﻿borough,response_type,n_sites
+Brooklyn,Decreasing,1
+Brooklyn,Increase + flat,1
+Brooklyn,Increasing,4
+Brooklyn,Peak at 500 m,4
+Brooklyn,Stable,2
+Brooklyn,Trough at 500 m,3
+Manhattan,Increase + flat,2
+Manhattan,Increasing,8
+Manhattan,Peak at 500 m,1
+Manhattan,Stable,1
+Manhattan,Trough at 500 m,1
+Queens,Decrease + flat,2
+Queens,Decreasing,1
+Queens,Increasing,6
+Queens,Peak at 500 m,2
+Queens,Stable,1
+Queens,Trough at 500 m,1

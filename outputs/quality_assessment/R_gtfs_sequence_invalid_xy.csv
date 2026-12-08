@@ -1,0 +1,1 @@
+﻿trip_id,stop_id,arrival_time,departure_time,stop_sequence,parent_stop_id,stop_name,stop_lat,stop_lon,route_order,direction_id,shape_id,service_date,gtfs_stop_id,site_id,station_id,borough

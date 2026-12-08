@@ -1,0 +1,13 @@
+﻿lu_code,landuse_class,include_main
+01,RES,True
+02,RES,True
+03,RES,True
+04,MIX,True
+05,COM,True
+06,IND,True
+07,TRA,True
+08,PUB,True
+09,GRN,True
+10,TRA,True
+11,VAC,False
+UNK,UNK,False

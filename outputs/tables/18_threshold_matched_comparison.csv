@@ -1,0 +1,4 @@
+﻿threshold,matched_n,direction_agreement,delta_rho,rank_rho_300,rank_rho_500,rank_rho_1000,top10_jaccard_300,top10_jaccard_500,top10_jaccard_1000,mean_abs_rank_shift_300,mean_abs_rank_shift_500,mean_abs_rank_shift_1000
+0.9,41,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0
+0.95,41,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0
+0.98,38,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0

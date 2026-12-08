@@ -1,0 +1,180 @@
+﻿group,check,issue_count,status,note
+raw,ZIP CRC: 原始下载 ZIP.zip,0,PASS,
+raw,GeoJSON structure: MTA_Subway_Stations.geojson,0,PASS,
+raw,GeoJSON empty geometry: MTA_Subway_Stations.geojson,0,PASS,Complexes use official CSV coordinates in Section 1.1
+raw,GeoJSON structure: MTA_Subway_Complexes.geojson,0,PASS,
+raw,GeoJSON empty geometry: MTA_Subway_Complexes.geojson,445,WARNING,Complexes use official CSV coordinates in Section 1.1
+raw,GeoJSON structure: NYC_Borough_Boundaries_26c.geojson,0,PASS,
+raw,GeoJSON empty geometry: NYC_Borough_Boundaries_26c.geojson,0,PASS,Complexes use official CSV coordinates in Section 1.1
+raw,GeoJSON structure: MTA_Subway_Service_Lines.geojson,0,PASS,
+raw,GeoJSON empty geometry: MTA_Subway_Service_Lines.geojson,0,PASS,Complexes use official CSV coordinates in Section 1.1
+raw,ZIP CRC: gtfs_subway.zip,0,PASS,
+raw,ZIP CRC: 原始下载文件.zip,0,PASS,
+raw,GeoJSON structure: MTA_Subway_Entrances.geojson,0,PASS,
+raw,GeoJSON empty geometry: MTA_Subway_Entrances.geojson,0,PASS,Complexes use official CSV coordinates in Section 1.1
+spatial,Expected SHP: 02_MTA_Stations/MTA_Subway_Stations.shp,0,PASS,
+spatial,Expected SHP: 03_MTA_Complexes/MTA_Subway_Complexes.shp,0,PASS,
+spatial,Expected SHP: 04_Borough_Boundaries/NYC_Borough_Boundaries_26c.shp,0,PASS,
+spatial,Expected SHP: 05_Subway_Service_Lines/MTA_Subway_Service_Lines.shp,0,PASS,
+spatial,Expected SHP: 08_Subway_Entrances/MTA_Subway_Entrances.shp,0,PASS,
+spatial,Expected SHP: 02_MTA_Stations/MTA_Subway_Stations_CSV.shp,0,PASS,
+spatial,Expected SHP: 03_MTA_Complexes/MTA_Subway_Complexes_CSV.shp,0,PASS,
+spatial,Expected SHP: 08_Subway_Entrances/MTA_Subway_Entrances_CSV.shp,0,PASS,
+spatial,Expected SHP: 02_MTA_Stations/R_stations_candidate.shp,0,PASS,
+spatial,Expected SHP: 08_Subway_Entrances/R_entrances.shp,0,PASS,
+spatial,Expected SHP: 06_Subway_GTFS/R_stops.shp,0,PASS,
+spatial,Expected SHP: 06_Subway_GTFS/R_station_sequence.shp,0,PASS,
+spatial,Expected SHP: 06_Subway_GTFS/R_shapes.shp,0,PASS,
+spatial,Expected SHP: 06_Subway_GTFS/R_selected_shape.shp,0,PASS,
+spatial,Expected SHP: 02_MTA_Stations/R_Stations.shp,0,PASS,
+spatial,Expected SHP: 08_Subway_Entrances/R_Station_Entrances.shp,0,PASS,
+spatial,Expected SHP: 05_Subway_Service_Lines/R_Subway_Line.shp,0,PASS,
+spatial,Expected feature class: R_Stations,0,PASS,
+spatial,Expected feature class: R_Subway_Line,0,PASS,
+spatial,Expected feature class: R_Station_Entrances,0,PASS,
+spatial,Expected feature class: R_Study_Area_1000m,0,PASS,
+spatial,Expected feature class: R_Corridor_Parcels,0,PASS,
+spatial,Borough feature count (expected 5),0,PASS,
+spatial,MTA_Subway_Stations.shp EPSG,0,PASS,
+spatial,MTA_Subway_Stations.shp nonempty,0,PASS,
+geometry,MTA_Subway_Stations.shp,0,PASS,Review geometry table; repair only a working copy before overlay
+spatial,MTA_Subway_Stations_CSV.shp EPSG,0,PASS,
+spatial,MTA_Subway_Stations_CSV.shp nonempty,0,PASS,
+geometry,MTA_Subway_Stations_CSV.shp,1,WARNING,Review geometry table; repair only a working copy before overlay
+spatial,R_Stations.shp EPSG,0,PASS,
+spatial,R_Stations.shp nonempty,0,PASS,
+geometry,R_Stations.shp,0,PASS,Review geometry table; repair only a working copy before overlay
+spatial,R_stations_candidate.shp EPSG,0,PASS,
+spatial,R_stations_candidate.shp nonempty,0,PASS,
+geometry,R_stations_candidate.shp,1,WARNING,Review geometry table; repair only a working copy before overlay
+spatial,MTA_Subway_Complexes.shp EPSG,0,PASS,
+spatial,MTA_Subway_Complexes.shp nonempty,0,PASS,
+geometry,MTA_Subway_Complexes.shp,0,PASS,Review geometry table; repair only a working copy before overlay
+spatial,MTA_Subway_Complexes_CSV.shp EPSG,0,PASS,
+spatial,MTA_Subway_Complexes_CSV.shp nonempty,0,PASS,
+geometry,MTA_Subway_Complexes_CSV.shp,1,WARNING,Review geometry table; repair only a working copy before overlay
+spatial,NYC_Borough_Boundaries_26c.shp EPSG,0,PASS,
+spatial,NYC_Borough_Boundaries_26c.shp nonempty,0,PASS,
+geometry,NYC_Borough_Boundaries_26c.shp,0,PASS,Review geometry table; repair only a working copy before overlay
+spatial,MTA_Subway_Service_Lines.shp EPSG,0,PASS,
+spatial,MTA_Subway_Service_Lines.shp nonempty,0,PASS,
+geometry,MTA_Subway_Service_Lines.shp,0,PASS,Review geometry table; repair only a working copy before overlay
+spatial,R_Subway_Line.shp EPSG,0,PASS,
+spatial,R_Subway_Line.shp nonempty,0,PASS,
+geometry,R_Subway_Line.shp,0,PASS,Review geometry table; repair only a working copy before overlay
+spatial,R_selected_shape.shp EPSG,0,PASS,
+spatial,R_selected_shape.shp nonempty,0,PASS,
+geometry,R_selected_shape.shp,1,WARNING,Review geometry table; repair only a working copy before overlay
+spatial,R_shapes.shp EPSG,0,PASS,
+spatial,R_shapes.shp nonempty,0,PASS,
+geometry,R_shapes.shp,1,WARNING,Review geometry table; repair only a working copy before overlay
+spatial,R_station_sequence.shp EPSG,0,PASS,
+spatial,R_station_sequence.shp nonempty,0,PASS,
+geometry,R_station_sequence.shp,1,WARNING,Review geometry table; repair only a working copy before overlay
+spatial,R_stops.shp EPSG,0,PASS,
+spatial,R_stops.shp nonempty,0,PASS,
+geometry,R_stops.shp,1,WARNING,Review geometry table; repair only a working copy before overlay
+spatial,MTA_Subway_Entrances.shp EPSG,0,PASS,
+spatial,MTA_Subway_Entrances.shp nonempty,0,PASS,
+geometry,MTA_Subway_Entrances.shp,0,PASS,Review geometry table; repair only a working copy before overlay
+spatial,MTA_Subway_Entrances_CSV.shp EPSG,0,PASS,
+spatial,MTA_Subway_Entrances_CSV.shp nonempty,0,PASS,
+geometry,MTA_Subway_Entrances_CSV.shp,1,WARNING,Review geometry table; repair only a working copy before overlay
+spatial,R_entrances.shp EPSG,0,PASS,
+spatial,R_entrances.shp nonempty,0,PASS,
+geometry,R_entrances.shp,1,WARNING,Review geometry table; repair only a working copy before overlay
+spatial,R_Station_Entrances.shp EPSG,0,PASS,
+spatial,R_Station_Entrances.shp nonempty,0,PASS,
+geometry,R_Station_Entrances.shp,0,PASS,Review geometry table; repair only a working copy before overlay
+spatial,MapPLUTO_32118 EPSG,0,PASS,
+spatial,MapPLUTO_32118 nonempty,0,PASS,
+geometry,MapPLUTO_32118,18,WARNING,Review geometry table; repair only a working copy before overlay
+spatial,node EPSG,0,PASS,
+spatial,node nonempty,0,PASS,
+geometry,node,0,PASS,Review geometry table; repair only a working copy before overlay
+spatial,lion EPSG,0,PASS,
+spatial,lion nonempty,0,PASS,
+geometry,lion,3,WARNING,Review geometry table; repair only a working copy before overlay
+spatial,R_Stations EPSG,0,PASS,
+spatial,R_Stations nonempty,0,PASS,
+geometry,R_Stations,0,PASS,Review geometry table; repair only a working copy before overlay
+spatial,R_Subway_Line EPSG,0,PASS,
+spatial,R_Subway_Line nonempty,0,PASS,
+geometry,R_Subway_Line,0,PASS,Review geometry table; repair only a working copy before overlay
+spatial,R_Station_Entrances EPSG,0,PASS,
+spatial,R_Station_Entrances nonempty,0,PASS,
+geometry,R_Station_Entrances,0,PASS,Review geometry table; repair only a working copy before overlay
+spatial,R_Study_Area_1000m EPSG,0,PASS,
+spatial,R_Study_Area_1000m nonempty,0,PASS,
+geometry,R_Study_Area_1000m,0,PASS,Review geometry table; repair only a working copy before overlay
+spatial,R_Corridor_Parcels EPSG,0,PASS,
+spatial,R_Corridor_Parcels nonempty,0,PASS,
+geometry,R_Corridor_Parcels,18,WARNING,Review geometry table; repair only a working copy before overlay
+spatial,R_LION_node EPSG,0,PASS,
+spatial,R_LION_node nonempty,0,PASS,
+geometry,R_LION_node,0,PASS,Review geometry table; repair only a working copy before overlay
+spatial,R_LION_lion EPSG,0,PASS,
+spatial,R_LION_lion nonempty,0,PASS,
+geometry,R_LION_lion,3,WARNING,Review geometry table; repair only a working copy before overlay
+conversion,geojson_to_shp_report.csv,0,PASS,
+conversion,gdb_projection_report.csv,0,PASS,
+vector,MTA_Subway_Stations_CSV.shp record count,0,PASS,
+vector,MTA_Subway_Stations_CSV.shp invalid coordinates,0,PASS,"Rows retained in CSV, excluded from point geometry"
+vector,MTA_Subway_Stations_CSV.shp EPSG,0,PASS,
+vector,MTA_Subway_Complexes_CSV.shp record count,0,PASS,
+vector,MTA_Subway_Complexes_CSV.shp invalid coordinates,0,PASS,"Rows retained in CSV, excluded from point geometry"
+vector,MTA_Subway_Complexes_CSV.shp EPSG,0,PASS,
+vector,MTA_Subway_Entrances_CSV.shp record count,0,PASS,
+vector,MTA_Subway_Entrances_CSV.shp invalid coordinates,0,PASS,"Rows retained in CSV, excluded from point geometry"
+vector,MTA_Subway_Entrances_CSV.shp EPSG,0,PASS,
+vector,R_stations_candidate.shp record count,0,PASS,
+vector,R_stations_candidate.shp invalid coordinates,0,PASS,"Rows retained in CSV, excluded from point geometry"
+vector,R_stations_candidate.shp EPSG,0,PASS,
+vector,R_entrances.shp record count,0,PASS,
+vector,R_entrances.shp invalid coordinates,0,PASS,"Rows retained in CSV, excluded from point geometry"
+vector,R_entrances.shp EPSG,0,PASS,
+vector,R_stops.shp record count,0,PASS,
+vector,R_stops.shp invalid coordinates,0,PASS,"Rows retained in CSV, excluded from point geometry"
+vector,R_stops.shp EPSG,0,PASS,
+vector,R_station_sequence.shp record count,0,PASS,
+vector,R_station_sequence.shp invalid coordinates,0,PASS,"Rows retained in CSV, excluded from point geometry"
+vector,R_station_sequence.shp EPSG,0,PASS,
+vector,R_shapes.shp record count,0,PASS,
+vector,R_shapes.shp invalid coordinates,0,PASS,"Rows retained in CSV, excluded from point geometry"
+vector,R_shapes.shp EPSG,0,PASS,
+vector,R_selected_shape.shp record count,0,PASS,
+vector,R_selected_shape.shp invalid coordinates,0,PASS,"Rows retained in CSV, excluded from point geometry"
+vector,R_selected_shape.shp EPSG,0,PASS,
+stations,Missing site IDs,0,PASS,
+stations,Duplicate site IDs,0,PASS,
+stations,Duplicate station IDs,0,PASS,
+stations,Duplicate GTFS IDs,0,PASS,
+stations,Missing GTFS IDs,0,PASS,
+stations,Unmatched complexes,0,PASS,
+stations,Missing route order,0,PASS,
+stations,Unexpected borough,0,PASS,
+stations,Difference from original 45 sites,0,PASS,Reference only; do not force sample size
+stations,R spatial point count,0,PASS,
+stations,Entrances unmatched to master,0,PASS,
+stations,R entrance point count,0,PASS,
+stations,Master vs spatial site IDs,0,PASS,
+stations,Duplicate spatial site IDs,0,PASS,
+GTFS,routes primary key,0,PASS,
+GTFS,trips primary key,0,PASS,
+GTFS,stops primary key,0,PASS,
+GTFS,trips -> routes,0,PASS,
+GTFS,stop_times -> trips,0,PASS,
+GTFS,stop_times -> stops,0,PASS,
+GTFS,trips -> shapes,0,PASS,
+GTFS,Unknown service_id,0,PASS,
+GTFS,stop_times invalid sequence,0,PASS,
+GTFS,stop_times duplicate sequence,0,PASS,
+GTFS,shapes invalid sequence,0,PASS,
+GTFS,shapes duplicate sequence,0,PASS,
+GTFS,Master stations absent in selected sequence,0,PASS,[]
+GTFS,Extra stations in selected sequence,0,PASS,[]
+landuse,Unknown LandUse,2812,WARNING,
+landuse,Invalid BBL,0,PASS,
+landuse,Duplicate BBL records,0,PASS,Review mapping lots; do not automatically remove
+landuse,Nonpositive geometry area,0,PASS,
+landuse,Potential overlapping parcel coverage,1,WARNING,Excess area=2637.794 m2; tolerance=586.988 m2

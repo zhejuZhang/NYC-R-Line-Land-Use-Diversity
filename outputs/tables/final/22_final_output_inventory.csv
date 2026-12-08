@@ -1,0 +1,87 @@
+﻿category,filename,format,relative_path
+Statistical figure,F01_Multiscale_Diversity.png,.png,outputs\figures\final\F01_Multiscale_Diversity.png
+Statistical figure,F01_Multiscale_Diversity.svg,.svg,outputs\figures\final\F01_Multiscale_Diversity.svg
+Statistical figure,F02_Mean_Landuse_Composition.png,.png,outputs\figures\final\F02_Mean_Landuse_Composition.png
+Statistical figure,F02_Mean_Landuse_Composition.svg,.svg,outputs\figures\final\F02_Mean_Landuse_Composition.svg
+Statistical figure,F03_Along_Line_Diversity.png,.png,outputs\figures\final\F03_Along_Line_Diversity.png
+Statistical figure,F03_Along_Line_Diversity.svg,.svg,outputs\figures\final\F03_Along_Line_Diversity.svg
+Statistical figure,F04_Station_Scale_Sensitivity.png,.png,outputs\figures\final\F04_Station_Scale_Sensitivity.png
+Statistical figure,F04_Station_Scale_Sensitivity.svg,.svg,outputs\figures\final\F04_Station_Scale_Sensitivity.svg
+Statistical figure,F05_Cross_Scale_Rank_Agreement.png,.png,outputs\figures\final\F05_Cross_Scale_Rank_Agreement.png
+Statistical figure,F05_Cross_Scale_Rank_Agreement.svg,.svg,outputs\figures\final\F05_Cross_Scale_Rank_Agreement.svg
+Statistical figure,F06_Borough_Scale_Response.png,.png,outputs\figures\final\F06_Borough_Scale_Response.png
+Statistical figure,F06_Borough_Scale_Response.svg,.svg,outputs\figures\final\F06_Borough_Scale_Response.svg
+Statistical figure,F07_Representative_Station_Composition.png,.png,outputs\figures\final\F07_Representative_Station_Composition.png
+Statistical figure,F07_Representative_Station_Composition.svg,.svg,outputs\figures\final\F07_Representative_Station_Composition.svg
+Statistical figure,F08_Classification_Sensitivity.png,.png,outputs\figures\final\F08_Classification_Sensitivity.png
+Statistical figure,F08_Classification_Sensitivity.svg,.svg,outputs\figures\final\F08_Classification_Sensitivity.svg
+Statistical figure,F09_Index_Robustness.png,.png,outputs\figures\final\F09_Index_Robustness.png
+Statistical figure,F09_Index_Robustness.svg,.svg,outputs\figures\final\F09_Index_Robustness.svg
+Statistical figure,F10_Quality_Threshold_Sensitivity.png,.png,outputs\figures\final\F10_Quality_Threshold_Sensitivity.png
+Statistical figure,F10_Quality_Threshold_Sensitivity.svg,.svg,outputs\figures\final\F10_Quality_Threshold_Sensitivity.svg
+Map,M01_Study_Area.png,.png,outputs\maps\final\M01_Study_Area.png
+Map,M01_Study_Area.svg,.svg,outputs\maps\final\M01_Study_Area.svg
+Map,M02_Multiscale_Buffers.png,.png,outputs\maps\final\M02_Multiscale_Buffers.png
+Map,M02_Multiscale_Buffers.svg,.svg,outputs\maps\final\M02_Multiscale_Buffers.svg
+Map,M03_Multiscale_Shannon_Diversity.png,.png,outputs\maps\final\M03_Multiscale_Shannon_Diversity.png
+Map,M03_Multiscale_Shannon_Diversity.svg,.svg,outputs\maps\final\M03_Multiscale_Shannon_Diversity.svg
+Map,M04_Scale_Sensitivity.png,.png,outputs\maps\final\M04_Scale_Sensitivity.png
+Map,M04_Scale_Sensitivity.svg,.svg,outputs\maps\final\M04_Scale_Sensitivity.svg
+Map,M05_Rank_Changes.png,.png,outputs\maps\final\M05_Rank_Changes.png
+Map,M05_Rank_Changes.svg,.svg,outputs\maps\final\M05_Rank_Changes.svg
+Map,M06_Scale_Response_Types.png,.png,outputs\maps\final\M06_Scale_Response_Types.png
+Map,M06_Scale_Response_Types.svg,.svg,outputs\maps\final\M06_Scale_Response_Types.svg
+Map,M07_Dominant_Landuse.png,.png,outputs\maps\final\M07_Dominant_Landuse.png
+Map,M07_Dominant_Landuse.svg,.svg,outputs\maps\final\M07_Dominant_Landuse.svg
+Map,M08_Classification_Availability.png,.png,outputs\maps\final\M08_Classification_Availability.png
+Map,M08_Classification_Availability.svg,.svg,outputs\maps\final\M08_Classification_Availability.svg
+Map,M09_Method_Robustness.png,.png,outputs\maps\final\M09_Method_Robustness.png
+Map,M09_Method_Robustness.svg,.svg,outputs\maps\final\M09_Method_Robustness.svg
+Map,M10_Case_R_10.png,.png,outputs\maps\final\M10_Case_R_10.png
+Map,M10_Case_R_10.svg,.svg,outputs\maps\final\M10_Case_R_10.svg
+Map,M10_Case_R_261.png,.png,outputs\maps\final\M10_Case_R_261.png
+Map,M10_Case_R_261.svg,.svg,outputs\maps\final\M10_Case_R_261.svg
+Map,M10_Case_R_264.png,.png,outputs\maps\final\M10_Case_R_264.png
+Map,M10_Case_R_264.svg,.svg,outputs\maps\final\M10_Case_R_264.svg
+Map,M10_Case_R_266.png,.png,outputs\maps\final\M10_Case_R_266.png
+Map,M10_Case_R_266.svg,.svg,outputs\maps\final\M10_Case_R_266.svg
+Map,M10_Case_R_34.png,.png,outputs\maps\final\M10_Case_R_34.png
+Map,M10_Case_R_34.svg,.svg,outputs\maps\final\M10_Case_R_34.svg
+Map,M10_Case_R_607.png,.png,outputs\maps\final\M10_Case_R_607.png
+Map,M10_Case_R_607.svg,.svg,outputs\maps\final\M10_Case_R_607.svg
+Map,M10_Representative_Station_Comparison.png,.png,outputs\maps\final\M10_Representative_Station_Comparison.png
+Map,M10_Representative_Station_Comparison.svg,.svg,outputs\maps\final\M10_Representative_Station_Comparison.svg
+Statistical table,20_borough_summary.csv,.csv,outputs\tables\final\20_borough_summary.csv
+Statistical table,20_case_composition.csv,.csv,outputs\tables\final\20_case_composition.csv
+Statistical table,20_mean_composition.csv,.csv,outputs\tables\final\20_mean_composition.csv
+Statistical table,20_quality_threshold_summary.csv,.csv,outputs\tables\final\20_quality_threshold_summary.csv
+Statistical table,20_response_summary.csv,.csv,outputs\tables\final\20_response_summary.csv
+Statistical table,20_scale_summary.csv,.csv,outputs\tables\final\20_scale_summary.csv
+Statistical table,20_station_results_master.csv,.csv,outputs\tables\final\20_station_results_master.csv
+Statistical table,21_station_method_robustness.csv,.csv,outputs\tables\final\21_station_method_robustness.csv
+Statistical table,22_common_sample_results.csv,.csv,outputs\tables\final\22_common_sample_results.csv
+Statistical table,22_core_findings_robustness.csv,.csv,outputs\tables\final\22_core_findings_robustness.csv
+Statistical table,22_excluded_stations.csv,.csv,outputs\tables\final\22_excluded_stations.csv
+Statistical table,22_final_station_results.csv,.csv,outputs\tables\final\22_final_station_results.csv
+Statistical table,22_fixed_sample_robustness.csv,.csv,outputs\tables\final\22_fixed_sample_robustness.csv
+Statistical table,22_integrated_robustness.csv,.csv,outputs\tables\final\22_integrated_robustness.csv
+Statistical table,22_key_findings.csv,.csv,outputs\tables\final\22_key_findings.csv
+Statistical table,22_research_configuration.json,.json,outputs\tables\final\22_research_configuration.json
+Statistical table,22_top10_negative_change.csv,.csv,outputs\tables\final\22_top10_negative_change.csv
+Statistical table,22_top10_positive_change.csv,.csv,outputs\tables\final\22_top10_positive_change.csv
+Statistical table,22_top10_rank_change.csv,.csv,outputs\tables\final\22_top10_rank_change.csv
+Statistical table,22_top10_stations.csv,.csv,outputs\tables\final\22_top10_stations.csv
+Spatial dataset,R_Valid_Buffers.shp,.shp,outputs\spatial\R_Valid_Buffers.shp
+Spatial dataset,R_Valid_Buffers_1000.shp,.shp,outputs\spatial\R_Valid_Buffers_1000.shp
+Spatial dataset,R_Valid_Buffers_300.shp,.shp,outputs\spatial\R_Valid_Buffers_300.shp
+Spatial dataset,R_Valid_Buffers_500.shp,.shp,outputs\spatial\R_Valid_Buffers_500.shp
+Spatial dataset,R_Valid_Stations.shp,.shp,outputs\spatial\R_Valid_Stations.shp
+Geodatabase feature class,R_Final_Stations,File GDB,GIS/results.gdb/R_Final_Stations
+Geodatabase feature class,R_Valid_Stations,File GDB,GIS/results.gdb/R_Valid_Stations
+Geodatabase feature class,R_Final_Route,File GDB,GIS/results.gdb/R_Final_Route
+Geodatabase feature class,R_Buffers_300,File GDB,GIS/results.gdb/R_Buffers_300
+Geodatabase feature class,R_Buffers_500,File GDB,GIS/results.gdb/R_Buffers_500
+Geodatabase feature class,R_Buffers_1000,File GDB,GIS/results.gdb/R_Buffers_1000
+Geodatabase feature class,R_Buffers_All,File GDB,GIS/results.gdb/R_Buffers_All
+Geodatabase feature class,R_Valid_Buffers,File GDB,GIS/results.gdb/R_Valid_Buffers
+Statistical table,22_final_output_inventory.csv,.csv,outputs/tables/final/22_final_output_inventory.csv

@@ -1,0 +1,6 @@
+﻿Dataset,Source,Geometry,Input_Count,Output_Count,EPSG,Output
+MTA_Subway_Stations,.geojson,Point,496,496,32118,data\processed\02_MTA_Stations\MTA_Subway_Stations.shp
+MTA_Subway_Complexes,.csv,Point,445,445,32118,data\processed\03_MTA_Complexes\MTA_Subway_Complexes.shp
+NYC_Borough_Boundaries_26c,.geojson,Polygon,5,5,32118,data\processed\04_Borough_Boundaries\NYC_Borough_Boundaries_26c.shp
+MTA_Subway_Service_Lines,.geojson,Polyline,29,29,32118,data\processed\05_Subway_Service_Lines\MTA_Subway_Service_Lines.shp
+MTA_Subway_Entrances,.geojson,Point,2120,2120,32118,data\processed\08_Subway_Entrances\MTA_Subway_Entrances.shp

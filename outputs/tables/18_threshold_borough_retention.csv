@@ -1,0 +1,10 @@
+﻿threshold,borough,total,retained,retention_rate
+0.9,Brooklyn,16,16,1.0
+0.9,Manhattan,16,16,1.0
+0.9,Queens,13,13,1.0
+0.95,Brooklyn,16,15,0.9375
+0.95,Manhattan,16,13,0.8125
+0.95,Queens,13,13,1.0
+0.98,Brooklyn,16,14,0.875
+0.98,Manhattan,16,11,0.6875
+0.98,Queens,13,13,1.0

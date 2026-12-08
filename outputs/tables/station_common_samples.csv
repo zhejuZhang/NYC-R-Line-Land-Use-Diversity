@@ -1,0 +1,46 @@
+﻿site_id,common_90,common_95,common_98,stop_name,borough,route_order
+R_10,True,True,True,49 St,Manhattan,17
+R_13,True,True,True,28 St,Manhattan,20
+R_14,True,True,True,23 St,Manhattan,21
+R_16,True,True,True,8 St-NYU,Manhattan,23
+R_17,True,True,True,Prince St,Manhattan,24
+R_20,True,False,False,City Hall,Manhattan,26
+R_22,True,False,False,Rector St,Manhattan,28
+R_26,True,False,False,DeKalb Av,Brooklyn,32
+R_261,True,True,True,Forest Hills-71 Av,Queens,1
+R_262,True,True,True,67 Av,Queens,2
+R_263,True,True,True,63 Dr-Rego Park,Queens,3
+R_264,True,True,True,Woodhaven Blvd,Queens,4
+R_265,True,True,True,Grand Av-Newtown,Queens,5
+R_266,True,True,True,Elmhurst Av,Queens,6
+R_268,True,True,True,65 St,Queens,8
+R_269,True,True,True,Northern Blvd,Queens,9
+R_270,True,True,True,46 St,Queens,10
+R_271,True,True,True,Steinway St,Queens,11
+R_272,True,True,True,36 St,Queens,12
+R_273,True,True,True,Queens Plaza,Queens,13
+R_28,True,True,True,Union St,Brooklyn,34
+R_30,True,True,True,Prospect Av,Brooklyn,36
+R_31,True,True,True,25 St,Brooklyn,37
+R_32,True,True,True,36 St,Brooklyn,38
+R_33,True,True,True,45 St,Brooklyn,39
+R_34,True,True,True,53 St,Brooklyn,40
+R_35,True,True,True,59 St,Brooklyn,41
+R_36,True,True,True,Bay Ridge Av,Brooklyn,42
+R_37,True,True,True,77 St,Brooklyn,43
+R_38,True,True,True,86 St,Brooklyn,44
+R_39,True,True,True,Bay Ridge-95 St,Brooklyn,45
+R_602,True,True,True,14 St-Union Sq,Manhattan,22
+R_607,True,True,True,34 St-Herald Sq,Manhattan,19
+R_608,True,True,True,4 Av-9 St,Brooklyn,35
+R_611,True,True,False,Times Sq-42 St,Manhattan,18
+R_613,True,True,True,Lexington Av/59 St,Manhattan,14
+R_616,True,True,True,Jackson Hts-Roosevelt Av,Queens,7
+R_617,True,True,False,Atlantic Av-Barclays Ctr,Brooklyn,33
+R_620,True,True,True,Court St,Brooklyn,30
+R_623,True,True,True,Canal St,Manhattan,25
+R_624,True,False,False,Cortlandt St,Manhattan,27
+R_635,True,True,False,Whitehall St-South Ferry,Manhattan,29
+R_636,True,True,True,Jay St-MetroTech,Brooklyn,31
+R_8,True,True,True,5 Av/59 St,Manhattan,15
+R_9,True,True,True,57 St-7 Av,Manhattan,16

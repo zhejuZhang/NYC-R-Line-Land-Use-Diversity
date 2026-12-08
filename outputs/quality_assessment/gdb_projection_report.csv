@@ -1,0 +1,4 @@
+﻿source,output,source_epsg,target_epsg,input_count,output_count,transformation
+E:\NYC_R_Line\data\raw\01_MapPLUTO\MapPLUTO26v2.gdb\MapPLUTO_26v2_clipped,E:\NYC_R_Line\data\processed\01_MapPLUTO\MapPLUTO_32118.gdb\MapPLUTO_32118,2263,32118,856687,856687,
+E:\NYC_R_Line\data\raw\07_LION\nyclion\lion.gdb\node,E:\NYC_R_Line\data\processed\07_LION\LION_32118.gdb\node,2263,32118,139700,139700,
+E:\NYC_R_Line\data\raw\07_LION\nyclion\lion.gdb\lion,E:\NYC_R_Line\data\processed\07_LION\LION_32118.gdb\lion,2263,32118,243706,243706,

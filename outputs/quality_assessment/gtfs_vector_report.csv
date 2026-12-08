@@ -1,0 +1,5 @@
+﻿output,input_count,invalid_xy,output_count,target_epsg
+data\processed\06_Subway_GTFS\R_stops.shp,149,0,149,32118
+data\processed\06_Subway_GTFS\R_station_sequence.shp,45,0,45,32118
+data\processed\06_Subway_GTFS\R_shapes.shp,9,0,9,32118
+data\processed\06_Subway_GTFS\R_selected_shape.shp,1,0,1,32118

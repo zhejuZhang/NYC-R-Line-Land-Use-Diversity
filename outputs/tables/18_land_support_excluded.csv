@@ -1,0 +1,3 @@
+﻿site_id,min_class_availability,min_land_ratio,min_parcel_ratio,min_functional_ratio,eligible_base,stop_name,borough,route_order,common_90,common_95,common_98
+R_31,0.9827500928226692,0.8928133792252484,0.6499971945003006,0.6392082773990729,True,25 St,Brooklyn,37,True,True,True
+R_635,0.9594771979767024,0.4193710411721684,0.2815919070295239,0.2680612218322501,True,Whitehall St-South Ferry,Manhattan,29,True,True,False

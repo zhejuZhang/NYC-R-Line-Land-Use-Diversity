@@ -1,0 +1,18 @@
+﻿indicator,value
+Initial study stations,45.0
+Common valid stations,41.0
+Mean Shannon at 300 m,0.6443568632978628
+Mean Shannon at 500 m,0.6978316356398505
+Mean Shannon at 1000 m,0.7476023639105375
+Mean Shannon change,0.1032455006126746
+Stations with positive change,31.0
+Share with positive change,0.7560975609756098
+Spearman 300–500 m,0.7583623693379792
+Spearman 500–1000 m,0.5013937282229967
+Spearman 300–1000 m,0.267595818815331
+Top 10 endpoint Jaccard,0.1764705882352941
+Minimum Shannon-Simpson agreement,0.9385017421602788
+Maximum Shannon-Simpson agreement,0.9639372822299654
+Minimum classification rank agreement,0.4290940766550523
+Own-sample robustness scenarios,30.0
+Fixed common-sample stations,38.0

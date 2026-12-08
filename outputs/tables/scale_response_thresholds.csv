@@ -1,0 +1,22 @@
+﻿response_type,n_sites,threshold
+Increasing,19,0.01
+Peak at 500 m,7,0.01
+Trough at 500 m,5,0.01
+Decrease + flat,3,0.01
+Increase + flat,3,0.01
+Decreasing,2,0.01
+Stable,2,0.01
+Increasing,18,0.02
+Peak at 500 m,7,0.02
+Trough at 500 m,5,0.02
+Stable,4,0.02
+Increase + flat,3,0.02
+Decreasing,2,0.02
+Decrease + flat,2,0.02
+Increase + flat,14,0.05
+Increasing,11,0.05
+Stable,9,0.05
+Decrease + flat,3,0.05
+Peak at 500 m,2,0.05
+Trough at 500 m,1,0.05
+Decreasing,1,0.05
